@@ -1,0 +1,94 @@
+* {
+    margin: 10px;
+    padding: 5;
+    box-sizing: border-box;
+}
+
+
+#Intro {
+    background-color: chartreuse;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+
+}
+ 
+#Benefits {
+    background-color: rgb(175, 215, 120);
+    color: blue;
+    padding: 5px;
+}
+
+#Setup {
+    background-color: rgba(124, 234, 233, 0.5);
+    border: 2px solid black;
+    border-radius: 5%;
+    padding: 5px; 
+}
+
+nav {
+    background-color: rgb(194, 181, 181);
+    color: darkblue;
+    text-align: center;
+    padding: 8px;
+}
+
+header {
+    text-align: center;
+}
+header h1 {
+    font-size: xx-large;
+    color: tomato;
+    padding: 5px;
+}
+
+header h4 {
+    text-align: center;
+    padding-bottom: 5px;
+    
+}
+
+.container {
+    text-align: center;
+    padding-bottom: 5px;
+}
+
+#methods {
+    background-color: rgba(226, 190, 32, 0.8);
+    padding-right: 5px;
+}
+
+#Challenges {
+    background-color: #21bad9;
+    padding-top: 5px;
+}
+
+#Conclusion {
+    background-color: #2abc2a;
+}
+
+footer {
+    background-color: rgb(113, 99, 239);
+    text-align: center;
+}
+
+
+section p{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+
+img {
+    border: 2px solid black;
+}
+
+.dark{
+    background-color: black;
+    color:white;
+}
+
+.light{
+    background-color: rgb(248, 244, 244);
+    color:rgb(19, 18, 18);
+}
